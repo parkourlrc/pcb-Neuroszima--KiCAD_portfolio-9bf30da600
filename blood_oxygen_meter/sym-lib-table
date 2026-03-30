@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Arduino_tut_lib")(type "KiCad")(uri "${KIPRJMOD}/Arduino_tut_lib.kicad_sym")(options "")(descr ""))
+)
